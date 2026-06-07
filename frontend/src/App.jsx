@@ -1,20 +1,7 @@
-import { useEffect, useState } from "react";
+import AppRoutes from "./routes/AppRoutes.jsx";
 
 function App() {
-  const [message, setMessage] = useState("");
-
-  useEffect(() => {
-    fetch("http://localhost:5000")
-      .then((res) => res.text())
-      .then((data) => setMessage(data));
-  }, []);
-
-  return (
-    <div>
-      <h1>CareerPilot AI</h1>
-      <p>{message}</p>
-    </div>
-  );
+  return <AppRoutes />;
 }
 
 export default App;

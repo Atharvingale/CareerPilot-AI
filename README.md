@@ -1,16 +1,53 @@
-# React + Vite
+# CareerPilot AI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CareerPilot AI is an AI-powered resume analyzer and interview preparation platform for
+students, fresh graduates, internship seekers, and entry-level job applicants.
 
-Currently, two official plugins are available:
+The app helps candidates evaluate resume quality, improve ATS compatibility, identify
+missing skills, generate personalized learning roadmaps, practice mock interviews, and
+track readiness over time.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Resume analysis with ATS, content, skill, and clarity scores.
+- Skill-gap detection based on the user's target role.
+- Four-week learning roadmap generation.
+- Mock interview question generation for technical, project, and HR rounds.
+- Interview answer feedback with confidence and structure scoring.
+- Readiness dashboard and candidate profile workspace.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- Frontend: React, Vite, React Router.
+- Backend: Node.js, Express.
+- API mode: deterministic local analysis that works without external API keys.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+
+Install frontend dependencies:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Install backend dependencies:
+
+```bash
+cd backend
+npm install
+npm start
+```
+
+Frontend runs on `http://localhost:5173` by default. Backend runs on
+`http://localhost:5000`.
+
+## API Endpoints
+
+- `GET /api/health`
+- `POST /api/resume/analyze`
+- `POST /api/interview/questions`
+- `POST /api/interview/feedback`
+- `GET /api/users/progress`
+- `POST /api/users/profile`
